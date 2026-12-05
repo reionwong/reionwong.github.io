@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 375" width="776" height="428">
+<rect width="680" height="375" fill="#fff"/>
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#0b0c0c}
+.b{font-size:14px;font-weight:700}
+.m{font-size:12px;fill:#505a5f}
+.c{font-family:Menlo,Consolas,monospace;font-size:12px}
+.mine{fill:#e8f1f8;stroke:#1d70b8;stroke-width:2}
+.other{fill:#f3f2f1;stroke:#b1b4b6;stroke-width:2}
+.plain{fill:#fff;stroke:#0b0c0c;stroke-width:2}
+.stable{fill:#ffdd00}
+.line{fill:none;stroke:#505a5f;stroke-width:2}
+.head{fill:#505a5f}
+</style>
+
+<g text-anchor="middle">
+  <rect class="plain" x="100" y="10" width="340" height="50"/>
+  <text class="b" x="270" y="31">Mac program</text>
+  <text class="c" x="270" y="49">printf("hello\n")</text>
+
+  <rect class="mine" x="100" y="90" width="340" height="50"/>
+  <text class="b" x="270" y="111">Reef's libSystem (Mach-O)</text>
+  <text class="c" x="270" y="129">printf → buffer → flush</text>
+
+  <rect class="stable" x="100" y="170" width="340" height="30"/>
+  <text class="c" x="270" y="190" style="font-weight:700">reef_host-&gt;write(fd, bytes, size)</text>
+
+  <rect class="mine" x="100" y="230" width="340" height="50"/>
+  <text class="b" x="270" y="251">reef loader (ELF)</text>
+  <text class="c" x="270" y="269">hostWrite → glibc write()</text>
+
+  <rect class="other" x="100" y="310" width="340" height="50"/>
+  <text class="b" x="270" y="331">Linux kernel</text>
+  <text class="c" x="270" y="349">the write system call</text>
+</g>
+
+<path class="line" d="M270,60V80M270,140V160M270,200V220M270,280V300"/>
+<path class="head" d="M270,88l-6,-10h12zM270,168l-6,-10h12zM270,228l-6,-10h12zM270,308l-6,-10h12z"/>
+
+<path class="line" d="M470,335V25"/>
+<path class="head" d="M470,17l-6,10h12z"/>
+<text class="b" x="486" y="40">The result goes back up</text>
+<text class="m" x="486" y="250">Errors get the Mac's numbers:</text>
+<text class="c" x="486" y="268">EAGAIN</text><text class="c" x="560" y="268">11 → 35</text>
+<text class="c" x="486" y="284">EDEADLK</text><text class="c" x="560" y="284">35 → 11</text>
+</svg>

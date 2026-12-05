@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="776" height="365">
+<rect width="680" height="320" fill="#fff"/>
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#0b0c0c}
+.h{font-size:15px;font-weight:700}
+.b{font-size:13px;font-weight:700}
+.m{font-size:11px;fill:#505a5f}
+.c{font-family:Menlo,Consolas,monospace;font-size:11px}
+.ci{font-family:Menlo,Consolas,monospace;font-size:12px}
+.mine{fill:#e8f1f8;stroke:#1d70b8;stroke-width:2}
+.other{fill:#f3f2f1;stroke:#b1b4b6;stroke-width:2}
+.plain{fill:#fff;stroke:#0b0c0c;stroke-width:2}
+.line{fill:none;stroke:#1d70b8;stroke-width:2}
+.head{fill:#1d70b8}
+</style>
+
+<text class="h" x="12" y="18">In the file: placeholders that point to the next one</text>
+
+<path class="line" d="M59,56C59,34 247,34 247,52M247,56C247,30 529,30 529,52"/>
+<path class="head" d="M247,58l-5,-9h10zM529,58l-5,-9h10z"/>
+
+<g text-anchor="middle">
+  <rect class="mine" x="12" y="60" width="94" height="70"/>
+  <text class="b" x="59" y="80">rebase</text>
+  <text class="c" x="59" y="98">0x3f20</text>
+  <text class="m" x="59" y="118">next: 16 bytes</text>
+  <rect class="other" x="106" y="60" width="94" height="70"/>
+  <rect class="mine" x="200" y="60" width="94" height="70"/>
+  <text class="b" x="247" y="80">bind</text>
+  <text class="c" x="247" y="98">import 0</text>
+  <text class="m" x="247" y="118">next: 24 bytes</text>
+  <rect class="other" x="294" y="60" width="94" height="70"/>
+  <rect class="other" x="388" y="60" width="94" height="70"/>
+  <rect class="mine" x="482" y="60" width="94" height="70"/>
+  <text class="b" x="529" y="80">bind</text>
+  <text class="c" x="529" y="98">import 1</text>
+  <text class="m" x="529" y="118">next: 0 (end)</text>
+  <rect class="other" x="576" y="60" width="94" height="70"/>
+</g>
+<text class="m" x="12" y="146">The chain starts here.</text>
+
+<rect class="plain" x="12" y="160" width="656" height="52"/>
+<text class="ci" x="24" y="181">import 0</text>
+<text class="ci" x="110" y="181">_printf</text>
+<text class="ci" x="350" y="181">from libSystem.B.dylib</text>
+<text class="ci" x="24" y="201">import 1</text>
+<text class="ci" x="110" y="201">_OBJC_CLASS_$_NSWindow</text>
+<text class="ci" x="350" y="201">from AppKit</text>
+
+<text class="h" x="12" y="240">In memory: real addresses</text>
+
+<g text-anchor="middle">
+  <rect class="mine" x="12" y="250" width="94" height="56"/>
+  <text class="c" x="59" y="276">0x104a03f20</text>
+  <text class="m" x="59" y="294">start + 0x3f20</text>
+  <rect class="other" x="106" y="250" width="94" height="56"/>
+  <rect class="mine" x="200" y="250" width="94" height="56"/>
+  <text class="c" x="247" y="276">0x1080123a0</text>
+  <text class="m" x="247" y="294">printf</text>
+  <rect class="other" x="294" y="250" width="94" height="56"/>
+  <rect class="other" x="388" y="250" width="94" height="56"/>
+  <rect class="mine" x="482" y="250" width="94" height="56"/>
+  <text class="c" x="529" y="276">0x10c4f8e10</text>
+  <text class="m" x="529" y="294">NSWindow</text>
+  <rect class="other" x="576" y="250" width="94" height="56"/>
+</g>
+</svg>

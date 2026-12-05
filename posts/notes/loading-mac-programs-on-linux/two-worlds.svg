@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 395" width="776" height="451">
+<rect width="680" height="395" fill="#fff"/>
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#0b0c0c}
+.b{font-size:14px;font-weight:700}
+.h{font-size:15px;font-weight:700}
+.m{font-size:12px;fill:#505a5f}
+.mine{fill:#e8f1f8;stroke:#1d70b8;stroke-width:2}
+.other{fill:#f3f2f1;stroke:#b1b4b6;stroke-width:2}
+.plain{fill:#fff;stroke:#0b0c0c;stroke-width:2}
+.stable{fill:#ffdd00}
+.brace{fill:none;stroke:#505a5f;stroke-width:2}
+</style>
+
+<g text-anchor="middle">
+  <rect class="plain" x="120" y="10" width="340" height="44"/>
+  <text class="b" x="290" y="29">Mac program</text>
+  <text class="m" x="290" y="45">unchanged, as downloaded</text>
+
+  <rect class="mine" x="120" y="62" width="340" height="44"/>
+  <text class="b" x="290" y="81">Reef's frameworks</text>
+  <text class="m" x="290" y="97">AppKit, Foundation, CoreGraphics, ...</text>
+
+  <rect class="mine" x="120" y="114" width="340" height="44"/>
+  <text class="b" x="290" y="133">Reef's libSystem</text>
+  <text class="m" x="290" y="149">the C library and the system interface</text>
+
+  <rect class="stable" x="120" y="170" width="340" height="24"/>
+  <text class="b" x="290" y="187">host table: plain C functions</text>
+
+  <rect class="mine" x="120" y="206" width="340" height="44"/>
+  <text class="b" x="290" y="225">reef loader</text>
+  <text class="m" x="290" y="241">loads the Mach-O files, fills in the table</text>
+
+  <rect class="other" x="120" y="258" width="340" height="44"/>
+  <text class="b" x="290" y="277">glibc</text>
+  <text class="m" x="290" y="293">Linux's C library</text>
+
+  <rect class="other" x="120" y="310" width="340" height="44"/>
+  <text class="b" x="290" y="337">Linux kernel</text>
+</g>
+
+<path class="brace" d="M478,10H486V158H478"/>
+<text class="h" x="500" y="80">Mach-O</text>
+<text class="m" x="500" y="98">built for a Mac target</text>
+
+<path class="brace" d="M478,206H486V302H478"/>
+<text class="h" x="500" y="250">ELF</text>
+<text class="m" x="500" y="268">ordinary Linux code</text>
+
+<rect class="mine" x="120" y="372" width="14" height="14"/>
+<text class="m" x="141" y="384">Reef's own code</text>
+<rect class="stable" x="260" y="376" width="24" height="6"/>
+<text class="m" x="291" y="384">The main place the two halves meet</text>
+</svg>
