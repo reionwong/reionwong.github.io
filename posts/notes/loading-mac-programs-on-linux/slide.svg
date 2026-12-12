@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265" width="776" height="302">
+<rect width="680" height="265" fill="#fff"/>
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#0b0c0c}
+.h{font-size:15px;font-weight:700}
+.b{font-size:14px;font-weight:700}
+.m{font-size:12px;fill:#505a5f}
+.c{font-family:Menlo,Consolas,monospace;font-size:12px}
+.mine{fill:#e8f1f8;stroke:#1d70b8;stroke-width:2}
+.plain{fill:#fff;stroke:#0b0c0c;stroke-width:2}
+.line{fill:none;stroke:#505a5f;stroke-width:2}
+.head{fill:#505a5f}
+</style>
+
+<g text-anchor="middle">
+  <text class="h" x="160" y="20">Where the file wants it</text>
+  <text class="h" x="520" y="20">Where the loader puts it</text>
+
+  <rect class="plain" x="60" y="36" width="200" height="50"/>
+  <text class="b" x="160" y="57">__TEXT</text>
+  <text class="c" x="160" y="76">0x0</text>
+  <rect class="plain" x="60" y="94" width="200" height="50"/>
+  <text class="b" x="160" y="115">__DATA_CONST</text>
+  <text class="c" x="160" y="134">0x4000</text>
+  <rect class="plain" x="60" y="152" width="200" height="50"/>
+  <text class="b" x="160" y="173">__DATA</text>
+  <text class="c" x="160" y="192">0x8000</text>
+
+  <rect class="mine" x="420" y="36" width="200" height="50"/>
+  <text class="b" x="520" y="57">__TEXT</text>
+  <text class="c" x="520" y="76">0x104a00000</text>
+  <rect class="mine" x="420" y="94" width="200" height="50"/>
+  <text class="b" x="520" y="115">__DATA_CONST</text>
+  <text class="c" x="520" y="134">0x104a04000</text>
+  <rect class="mine" x="420" y="152" width="200" height="50"/>
+  <text class="b" x="520" y="173">__DATA</text>
+  <text class="c" x="520" y="192">0x104a08000</text>
+
+  <text class="m" x="340" y="54">+ slide</text>
+  <text class="m" x="340" y="112">+ slide</text>
+  <text class="m" x="340" y="170">+ slide</text>
+</g>
+
+<path class="line" d="M266,61H406M266,119H406M266,177H406"/>
+<path class="head" d="M414,61l-10,-6v12zM414,119l-10,-6v12zM414,177l-10,-6v12z"/>
+
+<text class="c" x="340" y="232" text-anchor="middle">slide = 0x104a00000 − 0x0 = 0x104a00000</text>
+<text class="m" x="340" y="254" text-anchor="middle">Every segment moves by the same amount, so the distances between them stay the same.</text>
+</svg>

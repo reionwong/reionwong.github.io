@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="776" height="502">
+<rect width="680" height="440" fill="#fff"/>
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#0b0c0c}
+.h{font-size:15px;font-weight:700}
+.b{font-size:14px;font-weight:700}
+.m{font-size:12px;fill:#505a5f}
+.c{font-family:Menlo,Consolas,monospace;font-size:12px}
+.mine{fill:#e8f1f8;stroke:#1d70b8;stroke-width:2}
+.other{fill:#f3f2f1;stroke:#b1b4b6;stroke-width:2}
+.plain{fill:#fff;stroke:#0b0c0c;stroke-width:2}
+.zoom{fill:none;stroke:#b1b4b6;stroke-width:1.5;stroke-dasharray:5 4}
+</style>
+
+<text class="h" x="100" y="20" text-anchor="middle">Universal file</text>
+<rect class="other" x="10" y="30" width="180" height="36"/>
+<text class="b" x="100" y="46" text-anchor="middle">fat header</text>
+<text class="m" x="100" y="60" text-anchor="middle">the list of slices</text>
+<rect class="mine" x="10" y="74" width="180" height="150"/>
+<text class="b" x="100" y="146" text-anchor="middle">x86_64 slice</text>
+<text class="m" x="100" y="164" text-anchor="middle">for Intel and AMD</text>
+<rect class="plain" x="10" y="232" width="180" height="150"/>
+<text class="b" x="100" y="304" text-anchor="middle">arm64 slice</text>
+<text class="m" x="100" y="322" text-anchor="middle">for ARM</text>
+
+<path class="zoom" d="M190,74L260,30M190,224L260,422"/>
+
+<text class="h" x="465" y="20" text-anchor="middle">Inside one slice</text>
+
+<rect class="other" x="260" y="30" width="410" height="36"/>
+<text class="b" x="272" y="53">header</text>
+<text class="c" x="350" y="53">0xfeedfacf · x86_64 · program</text>
+
+<rect class="plain" x="260" y="74" width="410" height="164"/>
+<text class="b" x="272" y="94">load commands</text>
+<text class="c" x="272" y="114">LC_SEGMENT_64</text><text class="c" x="450" y="114">__TEXT</text>
+<text class="c" x="272" y="130">LC_SEGMENT_64</text><text class="c" x="450" y="130">__DATA_CONST</text>
+<text class="c" x="272" y="146">LC_SEGMENT_64</text><text class="c" x="450" y="146">__DATA</text>
+<text class="c" x="272" y="162">LC_SEGMENT_64</text><text class="c" x="450" y="162">__LINKEDIT</text>
+<text class="c" x="272" y="178">LC_LOAD_DYLIB</text><text class="c" x="450" y="178">libSystem.B.dylib</text>
+<text class="c" x="272" y="194">LC_LOAD_DYLIB</text><text class="c" x="450" y="194">AppKit</text>
+<text class="c" x="272" y="210">LC_MAIN</text><text class="c" x="450" y="210">where main is</text>
+<text class="c" x="272" y="226">LC_DYLD_CHAINED_FIXUPS</text><text class="c" x="450" y="226">pointers to fix</text>
+
+<rect class="mine" x="260" y="246" width="410" height="36"/>
+<text class="b" x="272" y="269">__TEXT</text>
+<text class="m" x="400" y="269">machine code, constant strings</text>
+
+<rect class="mine" x="260" y="290" width="410" height="36"/>
+<text class="b" x="272" y="313">__DATA_CONST</text>
+<text class="m" x="400" y="313">pointer tables, fixed once at load</text>
+
+<rect class="mine" x="260" y="334" width="410" height="36"/>
+<text class="b" x="272" y="357">__DATA</text>
+<text class="m" x="400" y="357">variables</text>
+
+<rect class="mine" x="260" y="378" width="410" height="44"/>
+<text class="b" x="272" y="405">__LINKEDIT</text>
+<text class="m" x="400" y="398">for the loader: symbol names, the list</text>
+<text class="m" x="400" y="413">of pointers to fix, the code signature</text>
+</svg>
